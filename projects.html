@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<link rel="stylesheet" href="myprotfolio.css">
+
+<style>
+
+.div1{
+background-color: bisque;
+border: 2px solid red;
+border-radius: 5px;
+}
+
+h1{
+text-align:center;
+background-image:url(https://t4.ftcdn.net/jpg/08/86/49/53/360_F_886495385_XudXZcfZb7FqTwSWpDjwOEWfsol6Sw6e.jpg);
+background-size:cover;
+background-position:right;
+background-repeat:no-repeat;
+padding-top:50%;
+padding-bottom:50%;
+opacity:0.8;
+border:2px solid gray;
+padding:10px;
+font-weight:bold;
+font-family:'Trebuchet MS','Lucida Sans Unicode','Lucida Grande','Lucida Sans',Arial,sans-serif;
+}
+
+.div{
+background-color:beige;
+border:2px solid blue;
+padding:20px;
+border-bottom-left-radius:6px;
+border-bottom-right-radius:6px;
+border-top-right-radius:6px;
+text-align:center;
+font-style:italic;
+width:500px;
+height:20px;
+margin-left:35%;
+transition: transform 0.5s ease;
+cursor:pointer;
+}
+
+.div:hover{
+color:chocolate;
+box-shadow:2px 8px 5px gray;
+text-shadow:1px 2px 3px gray;
+transform:scale(1.2);
+}
+
+/* hidden project info like gallery */
+.project{
+display:none;
+font-style:oblique;
+margin-top:20px;
+text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>My<br>Projects:-</h1>
+
+<div class="div1">
+<nav>
+<ul class="nav">
+<li><a href="index.html">Home</a></li>
+<li><a href="About.html">About</a></li>
+<li><a href="Skills.html">Skills</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="contactme.html">contact me</a></li>
+</ul>
+</nav>
+</div>
+
+<!-- buttons -->
+<div>
+
+<h2 class="div" onclick="showProject('java')">Java Project</h2>
+
+<h2 class="div" onclick="showProject('web')">HTML & CSS Project</h2>
+
+</div>
+
+<!-- Java project info -->
+<div id="java" class="project">
+
+<h3>MY Java Project</h3>
+
+<p>This Java project on my webpage demonstrates how an attendance register can be created using stacks and queues.</p>
+
+<p>A queue stores students in the order their attendance is marked.</p>
+
+<p>A stack keeps track of the most recent entries so mistakes can be corrected easily.</p>
+
+<p>This project helps users understand how these data structures can be applied in a real-world system like managing classroom attendance.</p>
+
+</div>
+
+<!-- HTML CSS project info -->
+<div id="web" class="project">
+
+<h3>MY HTML & CSS Project (My Portfolio)</h3>
+
+<p>This project on my webpage demonstrates how HTML and CSS are used to design a responsive and user-friendly website.</p>
+
+<p>HTML is used to structure the content of the webpage.</p>
+
+<p>CSS is used to style the layout, colors, fonts, and animations.</p>
+
+<p>This project helps users understand how web pages are created and styled to build attractive websites.</p>
+
+</div>
+
+<footer class="footer">
+<p>copy right @SaiKrishna<strong> 2026 KLH University Hyderabad</strong></p>
+</footer>
+
+<script>
+
+function showProject(name){
+
+let projects=document.getElementsByClassName("project");
+
+for(let i=0;i<projects.length;i++){
+projects[i].style.display="none";
+}
+
+document.getElementById(name).style.display="block";
+
+}
+
+</script>
+
+</body>
+</html>
